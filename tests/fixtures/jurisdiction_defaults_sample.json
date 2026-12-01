@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-09-11",
+  "disclaimer": "Placeholder sample for software testing only. No rates or implementation statuses have been researched or verified. Defaults are non-authoritative starting points, not tax advice; confirm current applicability independently.",
+  "jurisdictions": {
+    "GB": {
+      "statutory_cit_rate": null,
+      "iir": {"status": "unknown", "effective_from": null},
+      "utpr": {"status": "unknown", "effective_from": null},
+      "qdmtt": {"status": "unknown", "effective_from": null},
+      "notes": "placeholder",
+      "sources": [],
+      "verified": false
+    },
+    "IE": {
+      "statutory_cit_rate": null,
+      "iir": {"status": "unknown", "effective_from": null},
+      "utpr": {"status": "unknown", "effective_from": null},
+      "qdmtt": {"status": "unknown", "effective_from": null},
+      "notes": "placeholder",
+      "sources": [],
+      "verified": false
+    },
+    "SG": {
+      "statutory_cit_rate": null,
+      "iir": {"status": "unknown", "effective_from": null},
+      "utpr": {"status": "unknown", "effective_from": null},
+      "qdmtt": {"status": "unknown", "effective_from": null},
+      "notes": "placeholder",
+      "sources": [],
+      "verified": false
+    }
+  }
+}

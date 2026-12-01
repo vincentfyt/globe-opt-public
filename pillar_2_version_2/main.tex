@@ -1,0 +1,136 @@
+\documentclass[preprint,11pt,a4paper,nonatbib]{elsarticle}
+
+% Elsevier elsarticle class (EJOR submission format): single column,
+% 11pt, 1.5 line spacing, no line numbers. The option nonatbib keeps
+% biblatex for the bibliography instead of the class's natbib.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+% One-inch margins: the class's preprint text block is too narrow for the
+% wider tables and displays.
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{textcomp}
+\usepackage{eurosym}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{amsthm}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{enumitem}
+\usepackage{setspace}
+% Line spacing: 1.5 for the EJOR submission. main-ssrn.tex defines
+% \ssrnversion before reading this file and gets single spacing.
+\ifdefined\ssrnversion
+  \singlespacing
+\else
+  \onehalfspacing
+\fi
+\usepackage[hidelinks]{hyperref}
+
+\usepackage[
+    backend=biber,
+    style=authoryear,
+    natbib=true,
+    maxcitenames=2,
+    maxbibnames=99
+]{biblatex}
+
+\addbibresource{references.bib}
+
+\setcounter{secnumdepth}{3}
+\setlist{nosep,leftmargin=*}
+\emergencystretch=4em
+
+\newcommand{\real}[1]{#1}
+
+% Automatic numbering: equations and statements are numbered within the
+% section; assumptions are numbered consecutively.
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{corollary}{Corollary}[section]
+\theoremstyle{definition}
+\newtheorem{assumption}{Assumption}
+\newtheorem{definition}{Definition}[section]
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}
+  \setlength{\parskip}{0pt}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\journal{European Journal of Operational Research}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Income Allocation under the OECD Pillar Two Global Minimum Tax: Endogenous Covered Taxes within Arm's-Length Ranges}
+
+\author{Yuteng Feng}
+\affiliation{organization={Independent researcher},
+             city={Shanghai},
+             country={China}}
+
+\begin{abstract}
+The OECD Pillar Two rules subject large multinational groups to a 15\%
+minimum tax computed jurisdiction by jurisdiction, while transfer
+pricing leaves firms some discretion over the allocation of group income
+within defensible arm's-length ranges. Compliance-oriented GloBE
+calculations take each jurisdiction's covered taxes as given for a fixed
+allocation. I develop a computable firm-side model of the Global
+Anti-Base Erosion (GloBE) mechanism in which covered taxes, and hence
+each jurisdiction's effective tax rate, respond endogenously to the
+allocation decision. The model separates the substance-based income
+exclusion, which enters only excess profit, from income-invariant fiscal
+incentives, which enter only covered taxes through a fixed covered-tax
+base offset; imperfect enforcement is summarized by a collection
+coefficient. In the baseline, the problem is a separable convex
+resource-allocation problem with a greedy threshold solution, and the
+residual planning space consists of exactly three margins: carve-out
+capacity, statutory-rate differentials, and enforcement gaps. Fiscal
+incentives introduce a strictly concave dilution region and a
+closed-form cure threshold determined by the statutory rate and the
+current effective tax rate. This yields a three-way menu of candidate
+stopping points (starve a jurisdiction, fill its incentive shelter, or
+allocate income exactly to the cure point), a structure preserved under
+losses and under step-probability audit-risk penalties. The baseline
+admits a linear-programming formulation without big-M constants, and the
+incentive case a piecewise-linear mixed-integer formulation with
+controlled approximation error. In a preregistered computational
+experiment on 191 instances calibrated from the public
+country-by-country reports of 73 groups, the top-up tax collected at the
+tax-minimizing allocations falls as the minimum rate rises in 62
+instances, although the group's total tax does not decrease. The
+preregistered hypothesis that attributes these decreases to the
+abandonment of cure points is not supported: 23.2\% of the decreases
+meet its attribution rule, against a threshold of 50\%. The instances
+are calibrations, not estimates.
+\end{abstract}
+
+% The first keyword must come from the EJOR keyword list (to be confirmed
+% in the submission system).
+\begin{keyword}
+OR in government \sep Global minimum tax \sep Transfer pricing \sep
+Mixed-integer programming \sep Resource allocation
+\JEL H25 \sep H87 \sep F23 \sep C61
+\end{keyword}
+
+\end{frontmatter}
+
+% PDF metadata: one author, without the class's trailing separator.
+\hypersetup{pdfauthor={Yuteng Feng}}
+
+% Main text
+\input{body.tex}
+
+% References
+\printbibliography[
+    heading=bibintoc,
+    title={References}
+]
+
+\end{document}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "globe-opt"
+version = "0.1.0"
+description = "Reference implementation of the firm-side OECD Pillar Two GloBE optimization model"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    # Validated HiGHS threads=1 forwarding; guards Windows native thread-exit faults.
+    "scipy>=1.18,<1.19",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["globe_opt*", "experiments*"]
+
+[tool.setuptools.package-data]
+globe_opt = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

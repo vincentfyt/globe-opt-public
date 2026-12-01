@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+batch_results.csv
+batch_smoke.csv
+/artifacts/
+.pytest-defaults-*
+/.pytest-defaults-optimality-stage2-mutation-evidence/
+.pytest-tmp-*
+.coverage
+*_instances.csv
+/generated_instances.json
+.claude/settings.local.json
+
+# Taxplorer data (CC BY-NC-ND): raw downloads and everything derived from them stay local
+/data/taxplorer/
+
+# Local LaTeX builds of the paper
+/pillar_2_version_2/build/
+
+# Jurisdiction reference data generated locally from the PwC tracker (not distributed)
+/globe_opt/data/jurisdiction_defaults.json

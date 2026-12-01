@@ -1,0 +1,135 @@
+{
+  "C": {
+    "payload": {
+      "jurisdictions": [
+        {
+          "name": "J",
+          "tau": 0.25,
+          "S": 10,
+          "D": 40,
+          "phi": 1,
+          "I_min": 0,
+          "I_max": 1000
+        }
+      ],
+      "I_total": 60,
+      "options": {
+        "K": 20
+      }
+    },
+    "response_text": "{\"certificate\":{\"achieved\":8.333333333333334,\"eps_sum\":0.0035156249999999997,\"gamma\":0.0009421518748826685,\"lower\":8.332391181458451},\"jurisdictions\":[{\"C\":5.0,\"Delta_statutory\":3.3333333333333335,\"E\":50.0,\"I\":60.0,\"T_j\":8.333333333333334,\"collected_top_up\":3.3333333333333335,\"name\":\"J\",\"rho\":0.08333333333333333,\"tags\":[\"interior (budget-pinned)\"]}],\"method\":\"milp\",\"t_min\":0.15,\"totals\":{\"C\":5.0,\"Delta_statutory\":3.3333333333333335,\"I\":60.0,\"T\":8.333333333333334,\"collected_top_up\":3.3333333333333335}}\n"
+  },
+  "D": {
+    "payload": {
+      "jurisdictions": [
+        {
+          "name": "J1",
+          "tau": 0.05,
+          "S": 30,
+          "D": 0,
+          "phi": 1,
+          "I_min": 0,
+          "I_max": 80
+        },
+        {
+          "name": "J2",
+          "tau": 0.25,
+          "S": 20,
+          "D": 0,
+          "phi": 1,
+          "I_min": 10,
+          "I_max": 100
+        },
+        {
+          "name": "J3",
+          "tau": 0.12,
+          "S": 10,
+          "D": 0,
+          "phi": 0,
+          "I_min": 0,
+          "I_max": 50
+        }
+      ],
+      "I_total": 150,
+      "options": {
+        "K": 20
+      }
+    },
+    "response_text": "{\"certificate\":{\"achieved\":20.0,\"eps_sum\":0.0,\"gamma\":3.552713678800501e-15,\"lower\":19.999999999999996},\"jurisdictions\":[{\"C\":4.0,\"Delta_statutory\":5.0,\"E\":50.0,\"I\":80.0,\"T_j\":9.0,\"collected_top_up\":5.0,\"name\":\"J1\",\"rho\":0.05,\"tags\":[\"box-upper\"]},{\"C\":4.999999999999999,\"Delta_statutory\":0.0,\"E\":0.0,\"I\":19.999999999999996,\"T_j\":4.999999999999999,\"collected_top_up\":0.0,\"name\":\"J2\",\"rho\":0.25,\"tags\":[\"interior (budget-pinned)\"]},{\"C\":6.0,\"Delta_statutory\":1.2,\"E\":40.0,\"I\":50.0,\"T_j\":6.0,\"collected_top_up\":0.0,\"name\":\"J3\",\"rho\":0.12,\"tags\":[\"box-upper\"]}],\"method\":\"lp\",\"t_min\":0.15,\"totals\":{\"C\":15.0,\"Delta_statutory\":6.2,\"I\":150.0,\"T\":20.0,\"collected_top_up\":5.0}}\n"
+  },
+  "F": {
+    "payload": {
+      "jurisdictions": [
+        {
+          "name": "J1",
+          "tau": 0.25,
+          "S": 10,
+          "D": 40,
+          "phi": 1,
+          "I_min": 0,
+          "I_max": 120
+        },
+        {
+          "name": "J2",
+          "tau": 0.16,
+          "S": 0,
+          "D": 0,
+          "phi": 1,
+          "I_min": 0,
+          "I_max": 200
+        }
+      ],
+      "I_total": 160,
+      "options": {
+        "K": 20
+      }
+    },
+    "response_text": "{\"certificate\":{\"achieved\":23.7,\"eps_sum\":0.0035156249999999997,\"gamma\":0.0,\"lower\":23.7},\"jurisdictions\":[{\"C\":0.0,\"Delta_statutory\":4.5,\"E\":30.0,\"I\":40.0,\"T_j\":4.5,\"collected_top_up\":4.5,\"name\":\"J1\",\"rho\":0.0,\"tags\":[\"shelter-fill\"]},{\"C\":19.2,\"Delta_statutory\":0.0,\"E\":120.0,\"I\":120.0,\"T_j\":19.2,\"collected_top_up\":0.0,\"name\":\"J2\",\"rho\":0.16,\"tags\":[\"interior (budget-pinned)\"]}],\"method\":\"milp\",\"t_min\":0.15,\"totals\":{\"C\":19.2,\"Delta_statutory\":4.5,\"I\":160.0,\"T\":23.7,\"collected_top_up\":4.5}}\n"
+  },
+  "H_PRIME": {
+    "payload": {
+      "jurisdictions": [
+        {
+          "name": "H-prime",
+          "tau": 0.25,
+          "S": 0,
+          "D": 30,
+          "phi": 0.5,
+          "I_min": 0,
+          "I_max": 150
+        }
+      ],
+      "I_total": 75,
+      "options": {
+        "K": 20
+      }
+    },
+    "response_text": "{\"certificate\":{\"achieved\":11.25,\"eps_sum\":0.0,\"gamma\":0.0,\"lower\":11.25},\"jurisdictions\":[{\"C\":11.25,\"Delta_statutory\":0.0,\"E\":75.0,\"I\":75.0,\"T_j\":11.25,\"collected_top_up\":0.0,\"name\":\"H-prime\",\"rho\":0.15,\"tags\":[\"feed\"]}],\"method\":\"lp\",\"t_min\":0.15,\"totals\":{\"C\":11.25,\"Delta_statutory\":0.0,\"I\":75.0,\"T\":11.25,\"collected_top_up\":0.0}}\n"
+  },
+  "I": {
+    "payload": {
+      "jurisdictions": [
+        {
+          "name": "J1",
+          "tau": 0.12,
+          "S": 10,
+          "D": 40,
+          "phi": 0,
+          "I_min": 0,
+          "I_max": 100
+        },
+        {
+          "name": "J2",
+          "tau": 0.2,
+          "S": 0,
+          "D": 0,
+          "phi": 1,
+          "I_min": 0,
+          "I_max": 100
+        }
+      ],
+      "I_total": 120
+    },
+    "response_text": "{\"certificate\":{\"achieved\":11.2,\"eps_sum\":0.0,\"gamma\":0.0,\"lower\":11.2},\"jurisdictions\":[{\"C\":7.199999999999999,\"Delta_statutory\":7.02,\"E\":90.0,\"I\":100.0,\"T_j\":7.199999999999999,\"collected_top_up\":0.0,\"name\":\"J1\",\"rho\":0.072,\"tags\":[\"box-upper\"]},{\"C\":3.9999999999999996,\"Delta_statutory\":0.0,\"E\":19.999999999999996,\"I\":19.999999999999996,\"T_j\":3.9999999999999996,\"collected_top_up\":0.0,\"name\":\"J2\",\"rho\":0.2,\"tags\":[\"interior (budget-pinned)\"]}],\"method\":\"lp\",\"t_min\":0.15,\"totals\":{\"C\":11.2,\"Delta_statutory\":7.02,\"I\":120.0,\"T\":11.2,\"collected_top_up\":0.0}}\n"
+  }
+}

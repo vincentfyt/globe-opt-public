@@ -1,0 +1,29 @@
+[
+  {
+    "code": "CA",
+    "rule": "utpr",
+    "field": "status",
+    "value": "proposed",
+    "reason": "Territory-level status cell says 'Final law in force', but the source's own UTPR detail says Bill C-31 was released 6 May 2026 and 'will introduce the UTPR'; the primary-source cross-check records it as still at Commons committee. Per-rule stage differs from the territory-level status.",
+    "source_url": "https://www.pwc.com/content/pwc/script/gx/en/pillar-two/pillar-two-md-2026-2.csv",
+    "added_on": "2026-09-13"
+  },
+  {
+    "code": "JE",
+    "rule": "qdmtt",
+    "field": ["status", "effective_from"],
+    "value": ["none", null],
+    "reason": "The source's own QDMTT detail states the 15% MCIT 'is not a top-up tax or a QDMTT, but a corporate income tax designed in accordance with the Model Rules'. QDMTT is absent from the OECD central record for Jersey.",
+    "source_url": "https://www.pwc.com/content/pwc/script/gx/en/pillar-two/pillar-two-md-2026-2.csv",
+    "added_on": "2026-09-13"
+  },
+  {
+    "code": "NZ",
+    "rule": "qdmtt",
+    "field": ["status", "effective_from"],
+    "value": ["none", null],
+    "reason": "The source's own detail describes the regime as a Domestic Income Inclusion Rule 'similar to a QDMTT but with some differences' (ownership-proportionate rather than 100%). QDMTT is absent from the OECD central record for New Zealand.",
+    "source_url": "https://www.pwc.com/content/pwc/script/gx/en/pillar-two/pillar-two-md-2026-2.csv",
+    "added_on": "2026-09-13"
+  }
+]
